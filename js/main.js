@@ -7,11 +7,9 @@ const audioFondo = document.getElementById('audio-fondo');
 audioFondo.volume = 0.1;
 audioFondo.currentTime = 2;
 
-window.addEventListener('load', () => {
-    audioFondo.play().catch(() => {
-        console.log('El navegador bloqueó la reproducción automática');
-    });
-});
+document.addEventListener('click', () => {
+    audioFondo.play();
+}, { once: true });
 const escena2 = document.getElementById('escenaFormulario');
 
 // Botones de navegación
