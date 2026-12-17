@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #d1e2fa; /* Fondo claro exterior */
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 10px;
+}
+
+/* Aplicamos tu imagen de flores como fondo */
+.tarjeta {
+    background-image: url('../img/fondo.jpeg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 430px;
+    min-height: 700px;
+    border-radius: 15px;
+    padding: 40px 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #5c3a3a;
+}
+
+.subtitulo {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: #0A2240;
+    font-weight: 700;
+}
+
+.frase {
+    font-size: 0.9rem;
+    color: #1A5FA8;
+    margin-top: 5px;
+}
+
+/* Contenedor flexible para poner "60" y "años" al lado */
+.contenedor-edad {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px; /* Distancia horizontal entre el 60 y "años" */
+    margin: 10px 0;
+}
+
+/* El número 60 con fuente clásica y textura imponente */
+.edad {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 5.2rem;
+    color: #0A2240;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+/* La palabra "años ♡" con la letra cursiva suelta y elegante */
+.anios {
+    font-family: 'Alex Brush', cursive;
+    font-size: 3rem;
+    color: #1A5FA8;
+    transform: translateY(8px); /* Alinea verticalmente el texto cursivo con el centro del 60 */
+    white-space: nowrap;
+}
+
+.conector {
+    font-family: 'Alex Brush', cursive;
+    font-size: 1.8rem;
+    color: #1A5FA8;
+    margin-top: -10px;
+}
+
+.nombre {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.2rem;
+    color: #0A2240;
+    line-height: 1.1;
+    margin: 10px 0;
+}
+
+.mensaje {
+    font-size: 0.85rem;
+    color: #0A2240;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+/* Sección Fecha, Hora y Lugar sin recuadro blanco */
+.info-evento {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin: 25px 0;
+    padding: 10px 0;
+    border-top: 1px solid rgba(224, 163, 176, 0.4);
+    border-bottom: 1px solid rgba(224, 163, 176, 0.4);
+}
+
+.item-evento {
+    flex: 1;
+    padding: 0 5px;
+}
+
+.item-evento.separado {
+    border-left: 1px solid rgba(224, 163, 176, 0.3);
+    border-right: 1px solid rgba(224, 163, 176, 0.3);
+}
+
+.item-evento .icono {
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.item-evento strong {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+    color: #0F3561;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.item-evento p {
+    font-size: 0.75rem;
+    color: #6e4852;
+    line-height: 1.3;
+    font-weight: 500;
+}
+
+/* Estilo interactivo para el bloque del calendario */
+.link-calendario {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border-radius: 12px;
+    padding: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    cursor: pointer;
+}
+
+.link-calendario:hover {
+    transform: translateY(-3px) scale(1.03);
+    background-color: rgba(216, 112, 130, 0.08);
+}
+
+.indicador-calendario {
+    display: block;
+    font-size: 0.75rem;
+    color: #1A5FA8;
+    font-weight: 600;
+    margin-top: 6px;
+    text-decoration: underline;
+}
+
+/* Estilo interactivo para el bloque de dirección */
+.link-lugar {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border-radius: 12px;
+    padding: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    cursor: pointer;
+}
+
+.link-lugar:hover {
+    transform: translateY(-3px) scale(1.03);
+    background-color: rgba(216, 112, 130, 0.08);
+}
+
+.indicador-mapa {
+    display: block;
+    font-size: 0.75rem;
+    color: #d87082;
+    font-weight: 600;
+    margin-top: 6px;
+    text-decoration: underline;
+}
+.seccion-confirmar p {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.seccion-confirmar button {
+    background-color: #0F3561;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(216, 112, 130, 0.3);
+    transition: transform 0.2s;
+}
+
+.seccion-confirmar button:hover {
+    transform: scale(1.04);
+}
+
+/* Ocultar elementos */
+.oculta {
+    display: none !important;
+}
+/* Estilo elegante para la fecha límite de confirmación */
+.fecha-limite {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #1A5FA8; /* Tono vino/rosado oscuro a juego con la tarjeta */
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+}
+/* Estilos de la Escena 2 */
+.titulo-escena2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: #1A5FA8;
+    margin: 20px 0;
+}
+
+#formConfirmacion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.campo {
+    text-align: left;
+}
+
+.campo label {
+    display: block;
+    font-size: 0.8rem;
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 5px 12px;
+    border-radius: 10px;
+    width: fit-content;
+    font-weight: 600;
+    color: #1A5FA8;
+    margin-bottom: 5px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #1A5FA8;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.03);
+}
+
+.campo input:focus {
+    border-color: #1A5FA8;
+}
+
+.btn-secundario {
+    background: transparent;
+    border: none;
+    color: #1A5FA8;
+    font-size: 0.8rem;
+    cursor: pointer;
+    text-decoration: underline;
+    margin-top: 15px;
+}
+
+/* Botón "ENVIAR CONFIRMACIÓN" con el mismo estilo del botón principal */
+#btnEnviar {
+    background-color: #1A5FA8;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(216, 112, 130, 0.35);
+    transition: transform 0.2s ease, background-color 0.3s ease;
+    width: 100%; /* Ocupa todo el ancho del formulario */
+    margin-top: 10px;
+}
+
+#btnEnviar:hover {
+    background-color: #1A5FA8;
+    transform: scale(1.03);
+}
+
+#btnEnviar:disabled {
+    background-color: #cca3ab;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.arenga-final {
+    position: relative;
+    color: #0F3561;
+    padding: 22px 65px 22px 15px;
+    margin: 35px 5px 25px;
+    min-height: 90px;
+
+}
+.frase-final {
+    position: relative;
+    color: #0F3561;
+    padding: 22px 65px 22px 15px;
+    margin: 35px 5px 25px;
+    min-height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    clip-path: polygon(
+        2% 12%, 12% 5%, 25% 9%, 39% 2%,
+        55% 8%, 70% 1%, 85% 7%, 98% 3%,
+        96% 88%, 86% 96%, 72% 90%,
+        57% 98%, 42% 91%, 25% 97%,
+        12% 90%, 3% 94%
+    );
+
+    transform: rotate(-2deg);
+}
+.frase-final span:first-child {
+    font-family: 'Pacifico', cursive;
+    font-size: 19px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.copa {
+    position: absolute;
+    right: 12px;
+    bottom: 5px;
+    font-size: 48px;
+    transform: rotate(8deg);
+    filter: drop-shadow(2px 3px 3px #0006);
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación - Sebastian Aquije</title>
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@700&family=Great+Vibes&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animaciones.css">
+</head>
+<body>
+
+    <!-- Audios -->
+    <audio id="audio-fondo" src="audio/YTSave.to_YouTube_Media_4ovhKUrzu0w_Super-Campeones-Tsubasa-2002-Soundtrack-Parte-1_007_128k.m4a" loop></audio>
+
+    <!-- ESCENA 1: INVITACIÓN PRINCIPAL -->
+    <div id="escenaInvitacion" class="tarjeta">
+        <p class="subtitulo">¡ESTÁS CONVOCADO!</p>
+        <p class="frase">Celebremos juntos los</p>
+        
+        <!-- Bloque del 60 años al lado -->
+        <div class="contenedor-edad">
+            <h1 class="edad">18</h1>
+            <span class="anios">años</span>
+        </div>
+        <p class="conector">de</p>
+        <h2 class="nombre">Sebastian Aquije Pizango</h2>    
+
+        <p class="mensaje">
+            ¡La cancha nos espera para celebrar este día especial!<br>
+            <em>Prepara tu mejor jugada, ponte la camiseta y ven con todas las ganas de disfrutar de una buena pichanga.</em>
+        </p>
+
+            <!-- Datos del Evento -->
+        <div class="info-evento">
+            <!-- Tarjeta interactiva de la fecha para agregar al calendario -->
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=18+A%C3%B1os+-+Sebasti%C3%A1n+Aquije+P%C3%ADzango&dates=20261218T190000/20261218T210000&details=Celebremos+juntos+los+18+a%C3%B1os+de+Sebasti%C3%A1n+Aquije+P%C3%ADzango.+%C2%A1Te+esperamos!&location=R2C2%2B58W%2C+C.+Ontario%2C+Chorrillos+15056" target="_blank" rel="noopener noreferrer" class="item-evento link-calendario">
+            <span class="icono">📅</span>
+            <strong>FECHA</strong>
+            <p>Viernes<br>18/12/2026</p>
+            <span class="indicador-calendario">Agregar al calendario</span>
+        </a>
+            <div class="item-evento separado">
+                <span class="icono">⏰</span>
+                <strong>HORA</strong>
+                <p>7:00 p.m.</p>
+            </div>
+            
+        <!-- Tarjeta interactiva del lugar con Coordenadas GPS Exactas -->
+        <a href="https://maps.app.goo.gl/12Qse3JEMzm89nWN7" target="_blank" rel="noopener noreferrer" class="item-evento link-lugar">
+            <span class="icono">📍</span>
+            <strong>LUGAR</strong>
+            <p>Club deportivo Santa fe ontario<br>Chorrillos</p>
+            
+        </a>
+        
+        </div>
+
+        <div class="seccion-confirmar">
+            <button id="btnIrAConfirmar">CONFIRMAR ASISTENCIA</button>
+            <p class="fecha-limite"><div class="frase">
+            
+        </div class="arenga-final">
+            ¡Ven con ropa deportiva y listo para jugar!</p>
+
+        <div class="frase-final">
+            <span>¡El equipo no está completo sin ti!</span>
+                <span class="copa">🏆</span>
+        </div>
+
+        </div>
+    </div>
+
+        <!-- ESCENA 2: FORMULARIO DE ASISTENCIA -->
+    <div id="escenaFormulario" class="tarjeta oculta">
+        <p class="subtitulo">CONFIRMACIÓN DE ASISTENCIA</p>
+        
+        <h2 class="titulo-escena2">¿Quienes vienen a alentar? ⚽</h2>
+
+        <form id="formConfirmacion">
+            <div class="campo">
+                <label for="nombre">Nombre del jugador:</label>
+                <input type="text" id="nombre" placeholder="Ejemplo : Aquije Pizango" required>
+            </div>
+
+            <div class="campo">
+                <label for="cantPersonas">¿Cuántas personas asistirán en tu grupo?</label>
+                <input type="number" id="cantPersonas" min="1" max="10" placeholder="Ej: 2" required>
+            </div>
+
+            <div> 
+                <span>Puedes venir acompañado de tu familia. ¡Todos están invitados a alentar!</span>
+            </div>
+            
+            <button type="submit" id="btnEnviar">ENVIAR CONFIRMACIÓN</button>
+        </form>
+
+        <button id="btnVolver" class="btn-secundario">← ¡Nos vemos en la cancha! 🏆</button>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
