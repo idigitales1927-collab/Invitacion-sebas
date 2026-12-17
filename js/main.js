@@ -4,7 +4,7 @@ const URL_BASE_DATOS = 'https://script.google.com/macros/s/AKfycbwZYpxoZsQgPaaLf
 // Referencias a las dos escenas
 const escena1 = document.getElementById('escenaInvitacion');
 const audioFondo = document.getElementById('audio-fondo');
-audioFondo.volume = 0.1;
+audioFondo.volume = 0.05;
 audioFondo.currentTime = 2;
 
 document.addEventListener('click', () => {
